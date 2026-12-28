@@ -1,3 +1,5 @@
+import { posts } from "@/lib/posts";
+
 const SITE_URL = "https://excellentcoachingclassesdwd.in";
 
 export default function sitemap() {
@@ -35,6 +37,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${SITE_URL}/blog`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE_URL}/courses`,
       lastModified,
       changeFrequency: "monthly",
@@ -52,6 +60,12 @@ export default function sitemap() {
       changeFrequency: "yearly",
       priority: 0.8,
     },
+    ...posts.map((post) => ({
+      url: `${SITE_URL}${post.url}`,
+      lastModified: new Date(post.date),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    })),
     {
       url: `${SITE_URL}/gallery`,
       lastModified,
