@@ -282,6 +282,191 @@ export const posts = [
     ],
     "sources": [],
     "url": "/blog/how-class-4-and-5-preparation-works-week-to-week"
+  },
+  {
+    "slug": "aissee-sainik-school-class-6-exam-pattern-and-eligibility",
+    "title": "AISSEE (Sainik School) Class VI: exam pattern and eligibility, from the official bulletin",
+    "description": "The AISSEE Class VI paper pattern, marks, duration, qualifying marks and age eligibility, taken from the official AISSEE-2027 Information Bulletin published by the National Testing Agency, with the source linked.",
+    "date": "2026-12-28",
+    "blocks": [
+      [
+        "p",
+        "This post is built only from the official AISSEE-2027 Information Bulletin published by the National Testing Agency for the Sainik Schools Society. Every figure below is from that document, and the link is at the end so you can check it yourself. Dates and vacancies change every year; the pattern below is the one the 2027 bulletin sets out."
+      ],
+      [
+        "h2",
+        "Who conducts it, and for which class"
+      ],
+      [
+        "p",
+        "The National Testing Agency conducts the All India Sainik Schools Entrance Examination for the Sainik Schools Society, an autonomous organisation under the Ministry of Defence. The bulletin describes Sainik Schools as English-medium residential schools affiliated to the CBSE that prepare cadets for the National Defence Academy, the Indian Naval Academy and other training academies, and puts the number of Sainik Schools at 33. Admission through the examination is at Class VI and Class IX; for a child in Class 4 or Class 5, Class VI is the relevant entry."
+      ],
+      [
+        "h2",
+        "Class VI eligibility"
+      ],
+      [
+        "p",
+        "From the bulletin: the candidate should be between 10 and 12 years of age as on 31 March 2027, which means born between 1 April 2015 and 31 March 2017, both days inclusive. Boys and girls are both eligible to apply."
+      ],
+      [
+        "h2",
+        "The Class VI paper: 125 questions, 300 marks, 150 minutes"
+      ],
+      [
+        "ul",
+        [
+          "Language: 25 questions, 2 marks each, 50 marks",
+          "Mathematics: 50 questions, 3 marks each, 150 marks",
+          "Intelligence: 25 questions, 2 marks each, 50 marks",
+          "General Knowledge: 25 questions, 2 marks each, 50 marks"
+        ]
+      ],
+      [
+        "p",
+        "That is 125 questions for 300 marks in 150 minutes, from 2:00 pm to 4:30 pm, on paper with OMR answer sheets. There is no negative marking for a wrong answer, which the bulletin states plainly."
+      ],
+      [
+        "h2",
+        "What you need to score"
+      ],
+      [
+        "p",
+        "To qualify, a candidate needs a minimum of 25% marks in each section and 40% marks in the aggregate. The bulletin states that this does not apply to SC and ST candidates."
+      ],
+      [
+        "h2",
+        "Medium of the paper"
+      ],
+      [
+        "p",
+        "For Class VI a candidate can choose any of the 13 languages listed in the bulletin. For Class IX the medium is English only."
+      ],
+      [
+        "h2",
+        "What this means for preparation"
+      ],
+      [
+        "p",
+        "Mathematics is half the questions and half the marks, and each mathematics question is worth more than the others, so it carries the paper. Language, Intelligence and General Knowledge are 25 questions each at 2 marks - small enough to be neglected, and each one needed at 25% to qualify. A weekly test pattern that reports section-wise marks, not just a total, is the way to see a child's gap before the exam does."
+      ],
+      [
+        "h2",
+        "Where to read it yourself"
+      ],
+      [
+        "p",
+        "The bulletin is published on the NTA's Sainik School examination site and on the Sainik Schools Society site. Check the current year's bulletin before you rely on any date, fee or vacancy number, including anything on this page."
+      ]
+    ],
+    "sources": [
+      [
+        "AISSEE-2027 Information Bulletin (National Testing Agency, PDF)",
+        "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf"
+      ],
+      [
+        "NTA: AISSEE Information Bulletin page",
+        "https://exams.nta.nic.in/document/aissee-information-bulletin/"
+      ],
+      [
+        "Sainik Schools Society",
+        "https://sainikschoolsociety.in/"
+      ]
+    ],
+    "url": "/blog/aissee-sainik-school-class-6-exam-pattern-and-eligibility"
+  },
+  {
+    "slug": "jnvst-navodaya-class-6-how-selection-works",
+    "title": "JNVST (Navodaya) Class VI: how the selection test works and who is eligible",
+    "description": "The JNVST Class VI paper pattern, marks and duration, plus the eligibility rules on class, district and rural quota, taken from the Navodaya Vidyalaya Samiti's own enrolment policy, with the source linked.",
+    "date": "2026-12-28",
+    "blocks": [
+      [
+        "p",
+        "Everything here comes from the Navodaya Vidyalaya Samiti's published enrolment policy, which is linked at the end. The Samiti runs the Jawahar Navodaya Vidyalayas, which it describes as fully free residential co-educational schools, mainly for talented children from rural areas, teaching from Class VI to Class XII and affiliated to the CBSE."
+      ],
+      [
+        "h2",
+        "Who designs the test"
+      ],
+      [
+        "p",
+        "Admission is through a Selection Test designed and conducted by the CBSE, called the Jawahar Navodaya Vidyalaya Selection Test. The Samiti describes it as non-verbal in nature and class-neutral, designed so that talented children from rural areas can compete without disadvantage."
+      ],
+      [
+        "h2",
+        "The Class VI paper"
+      ],
+      [
+        "ul",
+        [
+          "Mental Ability: 40 questions, 50 marks, 60 minutes",
+          "Arithmetic: 20 questions, 25 marks, 30 minutes",
+          "Language: 20 questions, 25 marks, 30 minutes",
+          "Total: 80 questions, 100 marks, 2 hours"
+        ]
+      ],
+      [
+        "p",
+        "Mental Ability alone is half the marks. That is the single most useful thing on this page for a parent planning preparation: a child who is strong in arithmetic but has never practised mental ability questions is not half-prepared, they are prepared for a different paper."
+      ],
+      [
+        "h2",
+        "Who is eligible"
+      ],
+      [
+        "p",
+        "The enrolment policy sets out the conditions, and they are stricter than most parents expect:"
+      ],
+      [
+        "ul",
+        [
+          "The candidate must have studied and passed Classes III, IV and V from a Government, Government-aided or recognised school, spending one full academic session in each class.",
+          "The candidate must be studying in Class V for the whole of the academic session in a Government, Government-aided or recognised school in the same district where the Jawahar Navodaya Vidyalaya is located.",
+          "The candidate must be a bonafide resident of that district, with the residence certificate of the parent to be produced at verification.",
+          "A candidate who has already passed Class V in a previous session, or who is repeating, is not eligible. The policy states that no candidate is eligible to appear in the selection test for the second time under any circumstances."
+        ]
+      ],
+      [
+        "h2",
+        "The rural quota"
+      ],
+      [
+        "p",
+        "At least 75% of the seats in a district are filled from candidates provisionally selected from rural areas of that district, with the remaining seats open on merit to rural and urban candidates. A child who has studied in an urban-area school even for a single day in Classes III, IV or V is treated as an urban candidate."
+      ],
+      [
+        "h2",
+        "What this means for a Class 4 and Class 5 batch"
+      ],
+      [
+        "p",
+        "Because the test is taken in Class V and a repeater cannot sit it again, the preparation year is the one before it. That is why a Class 4 start exists at all: it gives a child a full year of mental ability, arithmetic and language practice before the only attempt they get."
+      ],
+      [
+        "h2",
+        "Read the policy before you rely on any of this"
+      ],
+      [
+        "p",
+        "Eligibility rules, dates and quotas are revised from year to year, and the enrolment policy and admission notification are the only versions that count. Both are published by the Navodaya Vidyalaya Samiti, and both are linked below."
+      ]
+    ],
+    "sources": [
+      [
+        "Navodaya Vidyalaya Samiti: JNVST enrolment policy",
+        "https://navodaya.gov.in/nvs/en/Admission-JNVST/Enrolment-Policy/"
+      ],
+      [
+        "Navodaya Vidyalaya Samiti: admission notifications",
+        "https://navodaya.gov.in/nvs/en/Admission-JNVST/Admission-Notifications/"
+      ],
+      [
+        "Navodaya Vidyalaya Samiti",
+        "https://navodaya.gov.in/"
+      ]
+    ],
+    "url": "/blog/jnvst-navodaya-class-6-how-selection-works"
   }
 ];
 
