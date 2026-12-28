@@ -92,6 +92,7 @@ export default function Footer() {
                 <div className="border-t border-gray-100 pt-8">
                     <p className="text-xs font-bold uppercase tracking-wider text-black mb-3">Popular pages</p>
                     <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-gray-800">
+                        <li><Link href="/blog" className="hover:text-[#941932]">Blog</Link></li>
                         <li><Link href="/best-coaching-classes-in-dharwad" className="hover:text-[#941932]">Best coaching classes in Dharwad</Link></li>
                         <li><Link href="/sainik-school-coaching-in-dharwad" className="hover:text-[#941932]">Sainik School coaching in Dharwad</Link></li>
                         <li><Link href="/navodaya-coaching-in-dharwad" className="hover:text-[#941932]">Navodaya coaching in Dharwad</Link></li>
