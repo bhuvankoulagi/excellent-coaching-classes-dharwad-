@@ -467,6 +467,306 @@ export const posts = [
       ]
     ],
     "url": "/blog/jnvst-navodaya-class-6-how-selection-works"
+  },
+  {
+    "slug": "aissee-exam-centre-what-to-carry-and-what-is-barred",
+    "title": "AISSEE exam centre: what to carry and what is barred",
+    "description": "The list of items candidates are not allowed to carry into the AISSEE exam hall, taken from the official AISSEE-2027 Information Bulletin, plus what the bulletin says about the admit card and the exam centre.",
+    "date": "2026-12-28",
+    "blocks": [
+      [
+        "p",
+        "This is the list the official AISSEE-2027 Information Bulletin publishes, not a summary of advice from elsewhere. It is the kind of thing that goes wrong on the morning of the exam, so it is worth reading a week before rather than on the day."
+      ],
+      [
+        "h2",
+        "What is barred from the examination hall"
+      ],
+      [
+        "p",
+        "The bulletin says candidates are NOT allowed to carry any of the following into the examination hall or room:"
+      ],
+      [
+        "ul",
+        [
+          "Instruments, geometry box or pencil box",
+          "Hand bag or purse",
+          "Cap or goggles",
+          "Any kind of paper, stationery or textual material, printed or written",
+          "Eatables, loose or packed",
+          "Mobile phone, ear phone, microphone or pager",
+          "Calculator, docu pen or slide ruler",
+          "Formulae or log tables",
+          "Whitener",
+          "Camera or tape recorder",
+          "Electronic watches with calculator facilities",
+          "Any metallic item or electronic gadget or device",
+          "Pointed instruments"
+        ]
+      ],
+      [
+        "p",
+        "Two of those catch families out more than the rest: an ordinary wristwatch with a calculator function, and anything metal on the child - a belt buckle, a hair pin, a bangle. The bulletin says any metallic item, and the security check follows the bulletin, not a discussion at the gate."
+      ],
+      [
+        "h2",
+        "The admit card"
+      ],
+      [
+        "p",
+        "Candidates download the admit card from the NTA website using the application number and password generated at registration, which the bulletin asks them to keep confidential. The examination centre is the one indicated on the admit card, and the bulletin states that any request to change the exam centre, date or time given on the admit card will not be considered under any circumstances."
+      ],
+      [
+        "h2",
+        "What that means in practice"
+      ],
+      [
+        "p",
+        "Print the admit card early, check the centre address on it rather than assuming it is the nearest school, and travel to see the route once if the centre is unfamiliar. The bulletin's own rule is that the centre cannot be changed, so a wrong assumption about where it is has no remedy later."
+      ],
+      [
+        "h2",
+        "The source"
+      ],
+      [
+        "p",
+        "Everything above is from paragraph 14 and the admit card section of the AISSEE-2027 Information Bulletin, which is linked below. Rules and lists are revised between years, so check the current bulletin before an exam, not this page."
+      ]
+    ],
+    "sources": [
+      [
+        "AISSEE-2027 Information Bulletin (National Testing Agency, PDF)",
+        "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf"
+      ],
+      [
+        "NTA: AISSEE Information Bulletin page",
+        "https://exams.nta.nic.in/document/aissee-information-bulletin/"
+      ]
+    ],
+    "url": "/blog/aissee-exam-centre-what-to-carry-and-what-is-barred"
+  },
+  {
+    "slug": "aissee-or-jnvst-how-the-two-class-6-papers-differ",
+    "title": "AISSEE or JNVST: how the two Class VI papers differ",
+    "description": "A side-by-side of the Sainik School (AISSEE) and Navodaya (JNVST) Class VI papers - sections, questions, marks, duration and qualifying rules - taken from the official bulletin and the NVS enrolment policy.",
+    "date": "2026-12-28",
+    "blocks": [
+      [
+        "p",
+        "Parents often ask which of the two is harder. The more useful question is how they differ, because a child preparing for both is preparing for two papers with different weightings. The figures below are from the official AISSEE-2027 Information Bulletin and the Navodaya Vidyalaya Samiti's enrolment policy, both linked at the end."
+      ],
+      [
+        "h2",
+        "AISSEE, Class VI"
+      ],
+      [
+        "ul",
+        [
+          "Language: 25 questions, 50 marks",
+          "Mathematics: 50 questions, 150 marks",
+          "Intelligence: 25 questions, 50 marks",
+          "General Knowledge: 25 questions, 50 marks",
+          "Total: 125 questions, 300 marks, 150 minutes, 2:00 pm to 4:30 pm"
+        ]
+      ],
+      [
+        "p",
+        "Paper and pencil with OMR answer sheets, no negative marking, and a qualifying requirement of 25% in each section and 40% in the aggregate, which the bulletin says does not apply to SC and ST candidates. For Class VI a candidate can choose any of 13 languages."
+      ],
+      [
+        "h2",
+        "JNVST, Class VI"
+      ],
+      [
+        "ul",
+        [
+          "Mental Ability: 40 questions, 50 marks, 60 minutes",
+          "Arithmetic: 20 questions, 25 marks, 30 minutes",
+          "Language: 20 questions, 25 marks, 30 minutes",
+          "Total: 80 questions, 100 marks, 2 hours"
+        ]
+      ],
+      [
+        "p",
+        "The Samiti describes the test as designed and conducted by the CBSE, non-verbal in nature and class-neutral, so that talented children from rural areas can compete without disadvantage."
+      ],
+      [
+        "h2",
+        "Where the two really differ"
+      ],
+      [
+        "p",
+        "Mental ability is half the JNVST paper and only about a sixth of the AISSEE paper, where mathematics carries half the marks. A child who is strong in mental ability but slow in mathematics is closer to ready for one than for the other. That is not a reason to pick one - a Class 4 or Class 5 batch usually prepares both - but it is a reason to look at section-wise marks rather than a total."
+      ],
+      [
+        "p",
+        "The eligibility rules differ more sharply than the papers. AISSEE Class VI eligibility is set by age: between 10 and 12 years as on 31 March 2027, that is born between 1 April 2015 and 31 March 2017, boys and girls. JNVST eligibility is set by schooling and residence: the child must be studying Class V in a Government, Government-aided or recognised school in the same district as the Jawahar Navodaya Vidyalaya, must have passed Classes III, IV and V, and must be a bonafide resident of that district. The Samiti also states that no candidate may appear in the selection test a second time."
+      ],
+      [
+        "h2",
+        "Check the current documents"
+      ],
+      [
+        "p",
+        "Both sets of figures are revised between years. Read the current AISSEE bulletin and the current JNVST admission notification before you rely on any of this."
+      ]
+    ],
+    "sources": [
+      [
+        "AISSEE-2027 Information Bulletin (National Testing Agency, PDF)",
+        "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf"
+      ],
+      [
+        "Navodaya Vidyalaya Samiti: JNVST enrolment policy",
+        "https://navodaya.gov.in/nvs/en/Admission-JNVST/Enrolment-Policy/"
+      ]
+    ],
+    "url": "/blog/aissee-or-jnvst-how-the-two-class-6-papers-differ"
+  },
+  {
+    "slug": "what-is-a-new-sainik-school",
+    "title": "What a New Sainik School is, and why one application covers both",
+    "description": "What the AISSEE bulletin says about approved New Sainik Schools: who runs them, how they differ from the 33 Sainik Schools, and why a single application form covers both.",
+    "date": "2026-12-28",
+    "blocks": [
+      [
+        "p",
+        "The AISSEE bulletin keeps referring to 'approved New Sainik Schools', and a parent reading the form for the first time can be forgiven for not knowing what they are. The bulletin explains it, and the explanation matters because it changes what you are applying for."
+      ],
+      [
+        "h2",
+        "The 33 Sainik Schools"
+      ],
+      [
+        "p",
+        "Sainik Schools are run by the Sainik Schools Society, an autonomous organisation under the Ministry of Defence. The bulletin describes them as English-medium residential schools affiliated to the CBSE that prepare cadets for the National Defence Academy, the Indian Naval Academy and other training academies, and puts the number of Sainik Schools at 33."
+      ],
+      [
+        "h2",
+        "The New Sainik Schools"
+      ],
+      [
+        "p",
+        "The Ministry of Defence has also approved New Sainik Schools in partnership with NGOs, private schools and State Governments. The bulletin says the scheme uses existing infrastructure in reputed private and government schools to open new capacity. These schools function under the aegis of the Sainik Schools Society and follow its rules, and alongside their own board curriculum they teach what the bulletin calls an Academic PLUS curriculum on the Sainik School pattern."
+      ],
+      [
+        "p",
+        "The practical difference, stated plainly in the bulletin: the fee structure, the education board and the language of instruction of a New Sainik School differ from school to school. So the name 'Sainik School' does not tell you the fee, the board or the medium - the individual school's own website does."
+      ],
+      [
+        "h2",
+        "One form, one fee"
+      ],
+      [
+        "p",
+        "A single application is submitted for both. The bulletin states that the application form is common for admission to Sainik Schools and approved New Sainik Schools, and that the fee is the same whether a candidate applies for Sainik Schools, New Sainik Schools, or both. It also lists the New Sainik Schools, with their websites, in an appendix, which is the place to check a specific school before you choose."
+      ],
+      [
+        "h2",
+        "Class VI entry"
+      ],
+      [
+        "p",
+        "For the 2027-28 academic year the bulletin says admission to the Sainik School vertical in New Sainik Schools is at Class VI for 80 schools, and at Class IX for 40 that have progressed that far. Of the seats in a New Sainik School, a maximum of 60% may be filled by students already studying in that school through a qualifying test, with the rest drawn from the AISSEE merit list."
+      ],
+      [
+        "h2",
+        "What to do with this"
+      ],
+      [
+        "p",
+        "If you are considering a New Sainik School, read that school's own website for its fee, board and medium before applying, and use the appendix of the current bulletin to find it. The bulletin is linked below."
+      ]
+    ],
+    "sources": [
+      [
+        "AISSEE-2027 Information Bulletin (National Testing Agency, PDF)",
+        "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf"
+      ],
+      [
+        "Sainik Schools Society",
+        "https://sainikschoolsociety.in/"
+      ]
+    ],
+    "url": "/blog/what-is-a-new-sainik-school"
+  },
+  {
+    "slug": "aissee-application-what-it-needs-and-what-it-costs",
+    "title": "AISSEE application: what it needs and what it costs",
+    "description": "The AISSEE application fee, the documents and photographs the form asks for, the correction window and the rules on refunds, from the official AISSEE-2027 Information Bulletin.",
+    "date": "2026-12-28",
+    "blocks": [
+      [
+        "p",
+        "The application is usually the parent's job, not the child's, and it is where small things go wrong: a photograph of the wrong size, a document not scanned, a payment that does not generate a confirmation page. These are the bulletin's own requirements."
+      ],
+      [
+        "h2",
+        "The fee"
+      ],
+      [
+        "ul",
+        [
+          "General, wards of defence personnel and ex-servicemen, and OBC (NCL) as per the central list: 850 rupees",
+          "Scheduled Castes and Scheduled Tribes: 700 rupees"
+        ]
+      ],
+      [
+        "p",
+        "The bulletin states that the fee is exclusive of any taxes or service charges payable to the bank or payment organisation, and that it is non-refundable - once paid it will not be returned under any circumstances."
+      ],
+      [
+        "h2",
+        "What the form asks for"
+      ],
+      [
+        "p",
+        "The entire process is online: filling the form, uploading scanned images and certificates, paying the fee, and printing the confirmation page. Candidates do not send any document to the NTA by post, fax or hand. Among the uploads the bulletin lists a scanned photograph in JPG format between 10 kb and 200 kb, and a domicile certificate."
+      ],
+      [
+        "h2",
+        "Keep two things safe"
+      ],
+      [
+        "p",
+        "The application number and password generated at registration are what the candidate uses later to view the registration data, download the admit card and see results, and the bulletin asks that they be kept confidential. The confirmation page should be downloaded, printed and kept."
+      ],
+      [
+        "h2",
+        "Corrections"
+      ],
+      [
+        "p",
+        "Before admit cards are issued, the NTA may provide a one-time correction window for successfully registered candidates, at its discretion. The bulletin says any correction made in that window is final and binding, and that changes to application particulars are ordinarily not entertained afterwards, including at the counselling or admission stage. So the correction window is the one chance, not the first of several."
+      ],
+      [
+        "h2",
+        "Late applications"
+      ],
+      [
+        "p",
+        "The 2027 cycle allowed a late submission window with an additional 500 rupee late fee. Whether a late window exists, and its dates, change every year - the current bulletin is the only place to check."
+      ],
+      [
+        "h2",
+        "The source"
+      ],
+      [
+        "p",
+        "All of the above is from the AISSEE-2027 Information Bulletin, linked below. Fees and dates change between cycles, so read the current bulletin rather than this page before you apply."
+      ]
+    ],
+    "sources": [
+      [
+        "AISSEE-2027 Information Bulletin (National Testing Agency, PDF)",
+        "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf"
+      ],
+      [
+        "NTA: AISSEE Information Bulletin page",
+        "https://exams.nta.nic.in/document/aissee-information-bulletin/"
+      ]
+    ],
+    "url": "/blog/aissee-application-what-it-needs-and-what-it-costs"
   }
 ];
 
