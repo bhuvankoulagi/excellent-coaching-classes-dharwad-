@@ -11,6 +11,30 @@ export default function sitemap() {
       priority: 1,
     },
     {
+      url: `${SITE_URL}/best-coaching-classes-in-dharwad`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/sainik-school-coaching-in-dharwad`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/navodaya-coaching-in-dharwad`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/class-4-and-5-entrance-coaching-dharwad`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${SITE_URL}/courses`,
       lastModified,
       changeFrequency: "monthly",
