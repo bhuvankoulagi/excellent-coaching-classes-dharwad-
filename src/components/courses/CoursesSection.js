@@ -90,7 +90,7 @@ export default function CoursesSection() {
                     <div className="flex justify-center items-center gap-4 mb-4">
                         {/* <img src="/assets/bg3.png" className="w-16 h-16 hidden sm:block" alt="" /> */}
                         <h1 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-                            Explore our Popular Courses
+                            Courses and batches for Sainik School and Navodaya coaching in Dharwad
                         </h1>
                     </div>
                     <p className="mt-6 text-lg leading-8 text-gray-600">
