@@ -136,6 +136,25 @@ export default function Home() {
             ))}
           </div>
           <p className="mt-10 text-gray-800">
+            Popular pages:{" "}
+            <Link href="/best-coaching-classes-in-dharwad" className="font-semibold text-[#941932] underline">
+              best coaching classes in Dharwad
+            </Link>
+            ,{" "}
+            <Link href="/sainik-school-coaching-in-dharwad" className="font-semibold text-[#941932] underline">
+              Sainik School coaching
+            </Link>
+            ,{" "}
+            <Link href="/navodaya-coaching-in-dharwad" className="font-semibold text-[#941932] underline">
+              Navodaya coaching
+            </Link>{" "}
+            and{" "}
+            <Link href="/class-4-and-5-entrance-coaching-dharwad" className="font-semibold text-[#941932] underline">
+              Class 4 and Class 5 entrance coaching
+            </Link>
+            .
+          </p>
+          <p className="mt-4 text-gray-800">
             See the{" "}
             <Link href="/courses" className="font-semibold text-[#941932] underline">
               courses and batch details
