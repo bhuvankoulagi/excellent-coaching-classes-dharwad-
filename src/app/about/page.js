@@ -4,6 +4,7 @@ import Milestones from "@/components/about/Milestones";
 import TogetherSection from "@/components/about/TogetherSection";
 import MissionVision from "@/components/about/MissionVision";
 import ChairmanSection from "@/components/about/ChairmanSection";
+import InstagramStrip from "@/components/home/InstagramStrip";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
 import PageHero from "@/components/common/PageHero";
@@ -50,9 +51,11 @@ export default function About() {
             <TogetherSection />
             <MissionVision />
             <ChairmanSection />
+            <InstagramStrip />
             <Footer />
             <WhatsAppButton />
         </main>
     );
 }
+
 
