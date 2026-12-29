@@ -2,6 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/common/Navbar";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
+import PageHero from "@/components/common/PageHero";
 import { posts } from "@/lib/posts";
 
 export const metadata = {
@@ -35,19 +36,16 @@ export default function BlogIndex() {
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
+      <PageHero
+        eyebrow="Notes for parents"
+        title="Entrance exams and coaching in Dharwad: notes for parents"
+        intro="Short, practical pieces about Sainik School, Navodaya and residential school entrance examinations, written for parents in Dharwad who are deciding where to start. Where a fact comes from an official source, the source is linked in the post."
+      />
       <div className="mx-auto max-w-4xl px-6 py-12 lg:px-8">
-        <h1 className="text-3xl font-bold tracking-tight text-black sm:text-4xl">
-          Entrance exams and coaching in Dharwad: notes for parents
-        </h1>
-        <p className="mt-6 text-lg leading-relaxed text-gray-800">
-          Short, practical pieces about Sainik School, Navodaya and residential school
-          entrance examinations, written for parents in Dharwad who are deciding where to
-          start. Where a fact comes from an official source, the source is linked in the post.
-        </p>
 
         <div className="mt-10 space-y-8">
           {posts.map((post) => (
-            <article key={post.slug} className="border-l-4 border-[#941932]/30 pl-5">
+            <article key={post.slug} className="lift rounded-2xl border border-[#f0e6d2] bg-white p-6">
               <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
                 {formatDate(post.date)}
               </p>
@@ -67,7 +65,7 @@ export default function BlogIndex() {
           ))}
         </div>
 
-        <div className="mt-12 rounded-lg bg-[#F8EBD3]/60 p-6">
+        <div className="mt-14 rounded-3xl border border-[#f0e6d2] bg-[#fbf7f0] p-8">
           <h2 className="text-xl font-bold text-black">Looking for a coaching class?</h2>
           <p className="mt-3 text-gray-800 leading-relaxed">
             Excellent Coaching Classes teaches Class 4 and Class 5 students for Sainik School,
@@ -85,3 +83,4 @@ export default function BlogIndex() {
     </main>
   );
 }
+
