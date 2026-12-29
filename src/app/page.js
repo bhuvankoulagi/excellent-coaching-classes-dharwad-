@@ -1,10 +1,10 @@
 import Link from "next/link";
 import Navbar from "@/components/common/Navbar";
-import Hero from "@/components/home/Hero";
+import HeroNew from "@/components/home/HeroNew";
+import StatsStrip from "@/components/home/StatsStrip";
+import QueryCards from "@/components/home/QueryCards";
 import Features from "@/components/home/Features";
-import StudentFeatures from "@/components/home/StudentFeatures";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
-import IntegrationSection from "@/components/home/IntegrationSection";
 import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
@@ -66,10 +66,9 @@ export default function Home() {
     <main className="min-h-screen">
       <HomePopup />
       <Navbar />
-      <Hero />
-      <Features />
-      <StudentFeatures />
-      <WhyChooseUs />
+      <HeroNew />
+      <StatsStrip />
+      <QueryCards />
 
       <section className="bg-[#FBF7F0] py-16">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
@@ -77,7 +76,7 @@ export default function Home() {
             Sainik School and Navodaya coaching in Dharwad
           </p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-[#0D1B2A] sm:text-4xl leading-tight">
-            Coaching classes in Dharwad for Sainik School and Navodaya entrance exams
+            What the coaching covers
           </h2>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-gray-700">
             Excellent Coaching Classes prepares Class 4 and Class 5 students in Dharwad for the
@@ -87,27 +86,27 @@ export default function Home() {
           </p>
 
           <dl className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
-            <div className="rounded-xl border border-gray-200 bg-white p-6">
+            <div className="lift rounded-xl border border-gray-200 bg-white p-6">
               <dt className="text-base font-bold text-[#941932]">Which exams</dt>
               <dd className="mt-2 text-gray-800 leading-relaxed">
                 Sainik School (AISSEE), Navodaya Vidyalaya (JNVST), Morarji Desai and Muddenahalli
                 residential school entrance examinations.
               </dd>
             </div>
-            <div className="rounded-xl border border-gray-200 bg-white p-6">
+            <div className="lift rounded-xl border border-gray-200 bg-white p-6">
               <dt className="text-base font-bold text-[#941932]">Which classes</dt>
               <dd className="mt-2 text-gray-800 leading-relaxed">
                 Class 4 and Class 5, for boys and girls.
               </dd>
             </div>
-            <div className="rounded-xl border border-gray-200 bg-white p-6">
+            <div className="lift rounded-xl border border-gray-200 bg-white p-6">
               <dt className="text-base font-bold text-[#941932]">Batch formats</dt>
               <dd className="mt-2 text-gray-800 leading-relaxed">
                 A 12-month regular batch across the school year, and a 2-month vacation batch in
                 the holidays.
               </dd>
             </div>
-            <div className="rounded-xl border border-gray-200 bg-white p-6">
+            <div className="lift rounded-xl border border-gray-200 bg-white p-6">
               <dt className="text-base font-bold text-[#941932]">How progress is tracked</dt>
               <dd className="mt-2 text-gray-800 leading-relaxed">
                 Weekly examinations and monthly tests, with weekly monitoring of each student&apos;s
@@ -129,6 +128,10 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <Features />
+      <WhyChooseUs />
+      <Testimonials />
 
       <section className="bg-white py-14">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
@@ -162,17 +165,6 @@ export default function Home() {
             </Link>
             .
           </p>
-          <p className="mt-4 text-gray-800">
-            See the{" "}
-            <Link href="/courses" className="font-semibold text-[#941932] underline">
-              courses and batch details
-            </Link>{" "}
-            or read{" "}
-            <Link href="/about" className="font-semibold text-[#941932] underline">
-              about the institute
-            </Link>
-            .
-          </p>
         </div>
       </section>
 
@@ -181,8 +173,6 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <IntegrationSection />
-      <Testimonials />
       <Footer />
       <WhatsAppButton />
     </main>
