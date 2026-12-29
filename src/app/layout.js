@@ -45,7 +45,7 @@ export const metadata = {
     canonical: "/",
   },
   icons: {
-    icon: "/assets/favicon.png",
+    icon: "/assets/favicon.svg",
     apple: "/assets/favicon.png",
   },
   openGraph: {
@@ -141,3 +141,4 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
