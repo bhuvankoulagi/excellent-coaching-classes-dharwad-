@@ -81,8 +81,12 @@ export default function HeroNew() {
           <div className="relative mx-auto max-w-sm">
             <div className="float-slow overflow-hidden rounded-3xl border-4 border-[#c8a24a]/70 shadow-2xl">
               <img
-                src="/assets/img35.ec86f164241358127498.png"
+                src="/assets/webp/img35.webp"
                 alt="A class in progress at Excellent Coaching Classes, Dharwad"
+                width="642"
+                height="648"
+                fetchPriority="high"
+                decoding="async"
                 className="h-72 w-full object-cover sm:h-80"
               />
             </div>
@@ -95,4 +99,5 @@ export default function HeroNew() {
     </section>
   );
 }
+
 
