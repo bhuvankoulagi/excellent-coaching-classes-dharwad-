@@ -2,7 +2,7 @@ const stats = [
   { value: '1996', label: 'Preparing students in Dharwad since' },
   { value: '4', label: 'Entrance examinations covered' },
   { value: '2', label: 'Batch formats: 12-month and 2-month' },
-  { value: '20+', label: 'Years of entrance preparation' },
+  { value: 'Class 4–5', label: 'Grades the coaching prepares' },
 ];
 
 export default function StatsStrip() {
