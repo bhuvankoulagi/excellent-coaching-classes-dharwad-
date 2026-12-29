@@ -2,6 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/common/Navbar";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
+import PageHero from "@/components/common/PageHero";
 
 export const metadata = {
   title: 'Navodaya Coaching in Dharwad (JNVST) for Class 4 and 5',
@@ -100,37 +101,36 @@ export default function Page() {
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
+      <PageHero
+        eyebrow="JNVST · Navodaya Vidyalaya"
+        title="Navodaya coaching in Dharwad (JNVST)"
+        intro="Excellent Coaching Classes, Dharwad prepares Class 4 and Class 5 students for the Jawahar Navodaya Vidyalaya Selection Test (JNVST). Classes run at Laxmeshwar Garden, Bharati Nagar, Dharwad, in a 12-month regular batch and a 2-month vacation batch, with weekly examinations and weekly monitoring of each student's improvement."
+      />
       <article className="mx-auto max-w-4xl px-6 py-12 lg:px-8">
-        <h1 className="text-3xl font-bold tracking-tight text-black sm:text-4xl leading-tight">
-          Navodaya coaching in Dharwad (JNVST)
-        </h1>
-        <p className="mt-6 text-lg leading-relaxed text-gray-800">
-          Excellent Coaching Classes, Dharwad prepares Class 4 and Class 5 students for the Jawahar Navodaya Vidyalaya Selection Test (JNVST). Classes run at Laxmeshwar Garden, Bharati Nagar, Dharwad, in a 12-month regular batch and a 2-month vacation batch, with weekly examinations and weekly monitoring of each student's improvement.
-        </p>
 
-          <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">Which class your child should be in</h2>
-          <ul className="mt-4 list-disc space-y-1 pl-6 text-lg leading-relaxed text-gray-800">
-              <li className="mt-2">Navodaya admission is through the JNVST, taken after Class 5. Preparation therefore starts in Class 4 and Class 5, and the institute teaches those two classes.</li>
-              <li className="mt-2">Boys and girls are both taught here for the entrance examinations.</li>
+          <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Which class your child should be in</h2>
+          <ul className="mt-6 list-none space-y-3 pl-0">
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Navodaya admission is through the JNVST, taken after Class 5. Preparation therefore starts in Class 4 and Class 5, and the institute teaches those two classes.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Boys and girls are both taught here for the entrance examinations.</li>
           </ul>
-          <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">What the Navodaya batch covers</h2>
-          <ul className="mt-4 list-disc space-y-1 pl-6 text-lg leading-relaxed text-gray-800">
-              <li className="mt-2">Full-fledged classes for the Navodaya Vidyalaya entrance syllabus, with detailed subject material for the papers the selection test sets.</li>
-              <li className="mt-2">Weekly examinations and monthly tests, with continuous monitoring of each student's improvement so that weak areas are worked on before the test.</li>
-              <li className="mt-2">The same batch also prepares students for Sainik School (AISSEE), Morarji Desai and Muddenahalli entrance examinations.</li>
+          <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">What the Navodaya batch covers</h2>
+          <ul className="mt-6 list-none space-y-3 pl-0">
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Full-fledged classes for the Navodaya Vidyalaya entrance syllabus, with detailed subject material for the papers the selection test sets.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Weekly examinations and monthly tests, with continuous monitoring of each student's improvement so that weak areas are worked on before the test.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">The same batch also prepares students for Sainik School (AISSEE), Morarji Desai and Muddenahalli entrance examinations.</li>
           </ul>
-          <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">Regular batch or vacation batch</h2>
-          <ul className="mt-4 list-disc space-y-1 pl-6 text-lg leading-relaxed text-gray-800">
-              <li className="mt-2">The 12-month regular batch runs across the school year with weekly testing throughout.</li>
-              <li className="mt-2">The 2-month vacation batch covers the same entrance syllabus in the summer holidays.</li>
+          <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Regular batch or vacation batch</h2>
+          <ul className="mt-6 list-none space-y-3 pl-0">
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">The 12-month regular batch runs across the school year with weekly testing throughout.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">The 2-month vacation batch covers the same entrance syllabus in the summer holidays.</li>
           </ul>
-          <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">How to join</h2>
-          <ul className="mt-4 list-disc space-y-1 pl-6 text-lg leading-relaxed text-gray-800">
-              <li className="mt-2">Call or WhatsApp +91 9538001300, +91 9538677021 or +91 7892608805, or send an enquiry from the contact page.</li>
-              <li className="mt-2">The centre is at Laxmeshwar Garden, Bharati Nagar, Dharwad. Fees and batch timings are shared on call.</li>
+          <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">How to join</h2>
+          <ul className="mt-6 list-none space-y-3 pl-0">
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Call or WhatsApp +91 9538001300, +91 9538677021 or +91 7892608805, or send an enquiry from the contact page.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">The centre is at Laxmeshwar Garden, Bharati Nagar, Dharwad. Fees and batch timings are shared on call.</li>
           </ul>
 
-        <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">Questions parents ask</h2>
+        <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Questions parents ask</h2>
         <div className="mt-6 space-y-6">
             <div className="border-l-4 border-[#941932]/30 pl-5">
               <h3 className="text-lg font-bold text-black">Is there Navodaya coaching in Dharwad for Class 4 and Class 5?</h3>
@@ -150,7 +150,7 @@ export default function Page() {
             </div>
         </div>
 
-        <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">Related pages</h2>
+        <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Related pages</h2>
         <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-gray-800">
               <li>
                 <Link href="/best-coaching-classes-in-dharwad" className="font-semibold text-[#941932] underline">Best coaching classes in Dharwad</Link>
@@ -169,8 +169,8 @@ export default function Page() {
               </li>
         </ul>
 
-        <div className="mt-12 rounded-lg bg-[#F8EBD3]/60 p-6">
-          <h2 className="text-xl font-bold text-black">Visit or call</h2>
+        <div className="mt-14 rounded-3xl border border-[#f0e6d2] bg-[#fbf7f0] p-8">
+          <h2 className="text-xl font-bold text-[#941932]">Visit or call</h2>
           <p className="mt-3 text-gray-800 leading-relaxed">
             Excellent Coaching Classes, Laxmeshwar Garden, Bharati Nagar, Dharwad, Karnataka.
             Phone and WhatsApp: +91 9538001300, +91 9538677021, +91 7892608805.
@@ -193,3 +193,4 @@ export default function Page() {
     </main>
   );
 }
+
