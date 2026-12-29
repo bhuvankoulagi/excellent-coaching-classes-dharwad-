@@ -150,6 +150,75 @@ export default function Page() {
             </div>
         </div>
 
+        <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">AISSEE and JNVST, side by side</h2>
+        <p className="mt-4 text-[17px] leading-relaxed text-gray-800">
+          The two examinations parents in Dharwad ask about most are the Sainik School entrance
+          (AISSEE) and the Navodaya selection test (JNVST). They are different papers, set by
+          different bodies, and a batch that prepares for one is not automatically preparing for
+          the other. The figures below are taken from the official AISSEE bulletin and the
+          Navodaya Vidyalaya Samiti&apos;s enrolment policy, and both sources are linked under the table.
+        </p>
+        <div className="mt-6 overflow-x-auto rounded-2xl border border-[#f0e6d2]">
+          <table className="w-full min-w-[38rem] border-collapse text-left text-[15px]">
+            <thead>
+              <tr className="bg-[#fbf7f0] text-[#941932]">
+                <th className="px-5 py-3 font-bold">&nbsp;</th>
+                <th className="px-5 py-3 font-bold">AISSEE (Sainik School)</th>
+                <th className="px-5 py-3 font-bold">JNVST (Navodaya)</th>
+              </tr>
+            </thead>
+            <tbody className="text-gray-800">
+              <tr className="border-t border-[#f0e6d2]">
+                <td className="px-5 py-3 font-semibold">Conducted by</td>
+                <td className="px-5 py-3">National Testing Agency, for the Sainik Schools Society</td>
+                <td className="px-5 py-3">CBSE, for the Navodaya Vidyalaya Samiti</td>
+              </tr>
+              <tr className="border-t border-[#f0e6d2]">
+                <td className="px-5 py-3 font-semibold">Paper</td>
+                <td className="px-5 py-3">125 questions, 300 marks, 150 minutes</td>
+                <td className="px-5 py-3">80 questions, 100 marks, 2 hours</td>
+              </tr>
+              <tr className="border-t border-[#f0e6d2]">
+                <td className="px-5 py-3 font-semibold">Sections</td>
+                <td className="px-5 py-3">Language 25 questions, Mathematics 50, Intelligence 25, General Knowledge 25</td>
+                <td className="px-5 py-3">Mental Ability 40 questions (50 marks), Arithmetic 20, Language 20</td>
+              </tr>
+              <tr className="border-t border-[#f0e6d2]">
+                <td className="px-5 py-3 font-semibold">Negative marking</td>
+                <td className="px-5 py-3">None</td>
+                <td className="px-5 py-3">Not stated in the enrolment policy</td>
+              </tr>
+              <tr className="border-t border-[#f0e6d2]">
+                <td className="px-5 py-3 font-semibold">What it takes to qualify</td>
+                <td className="px-5 py-3">25% in each section and 40% in aggregate, except SC and ST candidates</td>
+                <td className="px-5 py-3">Selection is by merit against the seats in the district, with at least 75% of seats filled from rural areas</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-4 text-sm leading-relaxed text-gray-600">
+          Sources:{" "}
+          <a
+            href="https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#941932] underline"
+          >
+            AISSEE-2027 Information Bulletin
+          </a>{" "}
+          and{" "}
+          <a
+            href="https://navodaya.gov.in/nvs/en/Admission-JNVST/Enrolment-Policy/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#941932] underline"
+          >
+            NVS enrolment policy
+          </a>
+          . Paper patterns and eligibility rules change between sessions, so check the current
+          year&apos;s bulletin before you rely on any of this.
+        </p>
+
         <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Related pages</h2>
         <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-gray-800">
               <li>
@@ -193,4 +262,5 @@ export default function Page() {
     </main>
   );
 }
+
 
