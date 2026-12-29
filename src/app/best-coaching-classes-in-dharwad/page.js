@@ -2,6 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/common/Navbar";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
+import PageHero from "@/components/common/PageHero";
 
 export const metadata = {
   title: 'Best Coaching Classes in Dharwad for Sainik School and Navodaya',
@@ -100,37 +101,36 @@ export default function Page() {
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
+      <PageHero
+        eyebrow="Coaching classes · Dharwad"
+        title="Best coaching classes in Dharwad for Sainik School and Navodaya entrance"
+        intro="If you are searching for coaching classes in Dharwad for a child in Class 4 or Class 5 who is aiming at Sainik School or Navodaya Vidyalaya, Excellent Coaching Classes at Laxmeshwar Garden, Bharati Nagar, Dharwad has been preparing students for exactly those entrance examinations since 1996."
+      />
       <article className="mx-auto max-w-4xl px-6 py-12 lg:px-8">
-        <h1 className="text-3xl font-bold tracking-tight text-black sm:text-4xl leading-tight">
-          Best coaching classes in Dharwad for Sainik School and Navodaya entrance
-        </h1>
-        <p className="mt-6 text-lg leading-relaxed text-gray-800">
-          If you are searching for coaching classes in Dharwad for a child in Class 4 or Class 5 who is aiming at Sainik School or Navodaya Vidyalaya, Excellent Coaching Classes at Laxmeshwar Garden, Bharati Nagar, Dharwad has been preparing students for exactly those entrance examinations since 1996.
-        </p>
 
-          <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">What to check before choosing a coaching class in Dharwad</h2>
-          <ul className="mt-4 list-disc space-y-1 pl-6 text-lg leading-relaxed text-gray-800">
-              <li className="mt-2">Which exams the batch is actually for. Sainik School (AISSEE), Navodaya Vidyalaya (JNVST), Morarji Desai and Muddenahalli are separate entrance examinations with their own papers, so a batch that only offers general tuition is a different thing from entrance coaching.</li>
-              <li className="mt-2">Whether the class starts at the right level. These entrance exams are taken after Class 5, so preparation starts in Class 4 and Class 5, not in the last months of Class 5.</li>
-              <li className="mt-2">How often the child is tested and how progress is reported back to you. Weekly examinations and a weekly review of each child is the pattern this institute uses.</li>
-              <li className="mt-2">Whether there is a vacation batch, for families who want the preparation to start in the summer holidays rather than across a full year.</li>
-              <li className="mt-2">Where the class is. Bharati Nagar is in the centre of Dharwad, which matters for a daily class across a school year.</li>
+          <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">What to check before choosing a coaching class in Dharwad</h2>
+          <ul className="mt-6 list-none space-y-3 pl-0">
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Which exams the batch is actually for. Sainik School (AISSEE), Navodaya Vidyalaya (JNVST), Morarji Desai and Muddenahalli are separate entrance examinations with their own papers, so a batch that only offers general tuition is a different thing from entrance coaching.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Whether the class starts at the right level. These entrance exams are taken after Class 5, so preparation starts in Class 4 and Class 5, not in the last months of Class 5.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">How often the child is tested and how progress is reported back to you. Weekly examinations and a weekly review of each child is the pattern this institute uses.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Whether there is a vacation batch, for families who want the preparation to start in the summer holidays rather than across a full year.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Where the class is. Bharati Nagar is in the centre of Dharwad, which matters for a daily class across a school year.</li>
           </ul>
-          <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">What Excellent Coaching Classes offers in Dharwad</h2>
-          <ul className="mt-4 list-disc space-y-1 pl-6 text-lg leading-relaxed text-gray-800">
-              <li className="mt-2">Entrance coaching for Sainik School (AISSEE), Navodaya Vidyalaya (JNVST), Morarji Desai and Muddenahalli residential school entrance examinations, for Class 4 and Class 5 students, boys and girls.</li>
-              <li className="mt-2">Two batch formats: a 12-month regular batch and a 2-month vacation batch, both covering the entrance syllabus with weekly examinations, monthly tests and weekly monitoring of each student's improvement.</li>
-              <li className="mt-2">A city-centre campus in Dharwad with separate residential and non-residential facilities, and a faculty that the institute describes as experienced and long-serving.</li>
-              <li className="mt-2">The institute states that it is the only institution in Karnataka to send the highest number of students to Sainik School every year, over the last 20 years.</li>
+          <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">What Excellent Coaching Classes offers in Dharwad</h2>
+          <ul className="mt-6 list-none space-y-3 pl-0">
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Entrance coaching for Sainik School (AISSEE), Navodaya Vidyalaya (JNVST), Morarji Desai and Muddenahalli residential school entrance examinations, for Class 4 and Class 5 students, boys and girls.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Two batch formats: a 12-month regular batch and a 2-month vacation batch, both covering the entrance syllabus with weekly examinations, monthly tests and weekly monitoring of each student's improvement.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">A city-centre campus in Dharwad with separate residential and non-residential facilities, and a faculty that the institute describes as experienced and long-serving.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">The institute states that it is the only institution in Karnataka to send the highest number of students to Sainik School every year, over the last 20 years.</li>
           </ul>
-          <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">Where it is and how to join</h2>
-          <ul className="mt-4 list-disc space-y-1 pl-6 text-lg leading-relaxed text-gray-800">
-              <li className="mt-2">Address: Laxmeshwar Garden, Bharati Nagar, Dharwad, Karnataka.</li>
-              <li className="mt-2">Phone and WhatsApp: +91 9538001300, +91 9538677021, +91 7892608805. Email: excellentdwd@gmail.com.</li>
-              <li className="mt-2">Fees and batch timings are not published on this website; the institute shares them on call. The best next step is to call and ask which batch suits your child's current class.</li>
+          <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Where it is and how to join</h2>
+          <ul className="mt-6 list-none space-y-3 pl-0">
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Address: Laxmeshwar Garden, Bharati Nagar, Dharwad, Karnataka.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Phone and WhatsApp: +91 9538001300, +91 9538677021, +91 7892608805. Email: excellentdwd@gmail.com.</li>
+              <li className="rounded-2xl border border-[#f0e6d2] bg-white px-5 py-4 text-[17px] leading-relaxed text-gray-800 transition hover:-translate-y-0.5 hover:border-[#c8a24a]">Fees and batch timings are not published on this website; the institute shares them on call. The best next step is to call and ask which batch suits your child's current class.</li>
           </ul>
 
-        <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">Questions parents ask</h2>
+        <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Questions parents ask</h2>
         <div className="mt-6 space-y-6">
             <div className="border-l-4 border-[#941932]/30 pl-5">
               <h3 className="text-lg font-bold text-black">Which are the best coaching classes in Dharwad for Sainik School and Navodaya?</h3>
@@ -150,7 +150,7 @@ export default function Page() {
             </div>
         </div>
 
-        <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">Related pages</h2>
+        <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Related pages</h2>
         <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-gray-800">
               <li>
                 <Link href="/sainik-school-coaching-in-dharwad" className="font-semibold text-[#941932] underline">Sainik School coaching in Dharwad</Link>
@@ -169,8 +169,8 @@ export default function Page() {
               </li>
         </ul>
 
-        <div className="mt-12 rounded-lg bg-[#F8EBD3]/60 p-6">
-          <h2 className="text-xl font-bold text-black">Visit or call</h2>
+        <div className="mt-14 rounded-3xl border border-[#f0e6d2] bg-[#fbf7f0] p-8">
+          <h2 className="text-xl font-bold text-[#941932]">Visit or call</h2>
           <p className="mt-3 text-gray-800 leading-relaxed">
             Excellent Coaching Classes, Laxmeshwar Garden, Bharati Nagar, Dharwad, Karnataka.
             Phone and WhatsApp: +91 9538001300, +91 9538677021, +91 7892608805.
@@ -193,3 +193,4 @@ export default function Page() {
     </main>
   );
 }
+
