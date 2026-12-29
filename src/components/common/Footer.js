@@ -100,6 +100,20 @@ export default function Footer() {
                     </ul>
                 </div>
 
+                {/* Part of Excellent Group */}
+                <div className="rounded-2xl border border-[#f0e6d2] bg-[#fbf7f0] px-6 py-5 text-center">
+                    <p className="text-sm font-semibold leading-relaxed text-[#0d1b2a]">
+                        Excellent Coaching Classes, Dharwad is part of{" "}
+                        <a
+                            href="https://excellentgroup.org.in"
+                            className="font-bold text-[#941932] underline decoration-[#c8a24a] decoration-2 underline-offset-2 hover:text-[#6d1226]"
+                        >
+                            Excellent Group of Institutions
+                        </a>
+                        .
+                    </p>
+                </div>
+
                 {/* Bottom Copyright */}
                 <div className="text-center pt-8 border-t border-gray-100">
                     <p className="text-sm font-semibold text-gray-800">
@@ -110,3 +124,4 @@ export default function Footer() {
         </footer>
     )
 }
+
