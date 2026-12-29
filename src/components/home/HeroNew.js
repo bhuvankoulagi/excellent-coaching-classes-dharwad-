@@ -33,8 +33,8 @@ export default function HeroNew() {
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-6 py-14 lg:grid-cols-2 lg:gap-14 lg:py-20 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
+          initial={{ y: 18 }}
+          animate={{ y: 0 }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
         >
           <p className="inline-flex items-center gap-2 rounded-full border border-[#c8a24a]/60 bg-white/10 px-4 py-1 text-xs font-semibold uppercase tracking-wider text-[#f6ecd6]">
