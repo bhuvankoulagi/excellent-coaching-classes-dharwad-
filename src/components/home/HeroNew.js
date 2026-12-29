@@ -78,19 +78,12 @@ export default function HeroNew() {
           transition={{ duration: 0.7, ease: 'easeOut', delay: 0.15 }}
           className="relative"
         >
-          <div className="relative mx-auto grid max-w-md grid-cols-2 gap-4">
-            <div className="float-slow overflow-hidden rounded-2xl border-4 border-[#c8a24a]/70 shadow-2xl">
+          <div className="relative mx-auto max-w-sm">
+            <div className="float-slow overflow-hidden rounded-3xl border-4 border-[#c8a24a]/70 shadow-2xl">
               <img
                 src="/assets/img35.ec86f164241358127498.png"
                 alt="A class in progress at Excellent Coaching Classes, Dharwad"
-                className="h-56 w-full object-cover sm:h-64"
-              />
-            </div>
-            <div className="mt-8 overflow-hidden rounded-2xl border-4 border-white/30 shadow-2xl">
-              <img
-                src="/assets/reg1.jpg"
-                alt="Classroom at Excellent Coaching Classes, Dharwad"
-                className="h-56 w-full object-cover sm:h-64"
+                className="h-72 w-full object-cover sm:h-80"
               />
             </div>
           </div>
@@ -102,3 +95,4 @@ export default function HeroNew() {
     </section>
   );
 }
+
