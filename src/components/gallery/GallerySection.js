@@ -24,9 +24,6 @@ export default function GallerySection() {
 
                 {/* Header */}
                 <div className="text-center mb-16 relative">
-                    <h1 className="text-4xl font-bold text-[#941932] inline-block border-b-2 border-[#941932] pb-2">
-                        Gallery
-                    </h1>
                     {/* Decorative Plane (using img53.png if appropriate, or just leaving simple for now) */}
                     <img
                         src="/assets/img53.png"
@@ -64,3 +61,4 @@ export default function GallerySection() {
         </section>
     );
 }
+
