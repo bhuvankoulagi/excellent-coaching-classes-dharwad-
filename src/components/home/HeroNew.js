@@ -88,8 +88,8 @@ export default function HeroNew() {
             </div>
             <div className="mt-8 overflow-hidden rounded-2xl border-4 border-white/30 shadow-2xl">
               <img
-                src="/assets/photos/16.jpg"
-                alt="Students at Excellent Coaching Classes, Dharwad"
+                src="/assets/img35.ec86f164241358127498.png"
+                alt="Classroom at Excellent Coaching Classes, Dharwad"
                 className="h-56 w-full object-cover sm:h-64"
               />
             </div>
