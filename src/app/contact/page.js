@@ -3,6 +3,7 @@ import ContactForm from "@/components/contact/ContactForm";
 import ContactInfo from "@/components/contact/ContactInfo";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
+import PageHero from "@/components/common/PageHero";
 
 export const metadata = {
   title: 'Contact Us',
@@ -37,6 +38,10 @@ export default function Contact() {
     return (
         <main className="min-h-screen">
             <Navbar />
+            <PageHero
+                eyebrow="Bharati Nagar · Dharwad"
+                title="Contact us"
+            />
             <ContactInfo />
             <ContactForm />
             <Footer />
@@ -44,3 +49,4 @@ export default function Contact() {
         </main>
     );
 }
+
