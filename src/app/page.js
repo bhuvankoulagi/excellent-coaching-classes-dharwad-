@@ -3,6 +3,7 @@ import Navbar from "@/components/common/Navbar";
 import HeroNew from "@/components/home/HeroNew";
 import StatsStrip from "@/components/home/StatsStrip";
 import QueryCards from "@/components/home/QueryCards";
+import PhotoStrip from "@/components/home/PhotoStrip";
 import Features from "@/components/home/Features";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Testimonials from "@/components/home/Testimonials";
@@ -69,6 +70,7 @@ export default function Home() {
       <HeroNew />
       <StatsStrip />
       <QueryCards />
+      <PhotoStrip />
 
       <section className="bg-[#FBF7F0] py-16">
         <div className="mx-auto max-w-5xl px-6 lg:px-8">
@@ -178,3 +180,4 @@ export default function Home() {
     </main>
   );
 }
+
