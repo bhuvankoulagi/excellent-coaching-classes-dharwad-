@@ -6,6 +6,7 @@ import MissionVision from "@/components/about/MissionVision";
 import ChairmanSection from "@/components/about/ChairmanSection";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
+import PageHero from "@/components/common/PageHero";
 
 export const metadata = {
   title: 'About the Institute',
@@ -40,6 +41,10 @@ export default function About() {
     return (
         <main className="min-h-screen">
             <Navbar />
+            <PageHero
+                eyebrow="Dharwad · since 1996"
+                title="About the institute"
+            />
             <AboutSection />
             <Milestones />
             <TogetherSection />
@@ -50,3 +55,4 @@ export default function About() {
         </main>
     );
 }
+
