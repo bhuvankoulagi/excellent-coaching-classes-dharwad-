@@ -81,14 +81,14 @@ export default function HeroNew() {
           <div className="relative mx-auto grid max-w-md grid-cols-2 gap-4">
             <div className="float-slow overflow-hidden rounded-2xl border-4 border-[#c8a24a]/70 shadow-2xl">
               <img
-                src="/assets/photos/hero-classroom.jpg"
+                src="/assets/img35.ec86f164241358127498.png"
                 alt="A class in progress at Excellent Coaching Classes, Dharwad"
                 className="h-56 w-full object-cover sm:h-64"
               />
             </div>
             <div className="mt-8 overflow-hidden rounded-2xl border-4 border-white/30 shadow-2xl">
               <img
-                src="/assets/img35.ec86f164241358127498.png"
+                src="/assets/img8.png"
                 alt="Classroom at Excellent Coaching Classes, Dharwad"
                 className="h-56 w-full object-cover sm:h-64"
               />
