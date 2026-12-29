@@ -71,54 +71,62 @@ export default function Home() {
       <StudentFeatures />
       <WhyChooseUs />
 
-      <section className="bg-[#F8EBD3]/40 py-14">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-black sm:text-4xl leading-tight">
+      <section className="bg-[#FBF7F0] py-16">
+        <div className="mx-auto max-w-5xl px-6 lg:px-8">
+          <p className="text-sm font-bold uppercase tracking-wider text-[#941932]">
+            Sainik School and Navodaya coaching in Dharwad
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-[#0D1B2A] sm:text-4xl leading-tight">
             Coaching classes in Dharwad for Sainik School and Navodaya entrance exams
           </h2>
-          <p className="mt-6 text-lg leading-relaxed text-gray-800">
-            Excellent Coaching Classes is a coaching institute in Dharwad, Karnataka that
-            prepares Class 4 and Class 5 students for entrance examinations: Sainik School
-            (AISSEE), Navodaya Vidyalaya (JNVST), Morarji Desai and Muddenahalli residential
-            schools. Classes run at Laxmeshwar Garden, Bharati Nagar, Dharwad, in a 12-month
-            regular batch and a 2-month vacation batch, with weekly examinations and weekly
-            monitoring of each student&apos;s improvement.
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-gray-700">
+            Excellent Coaching Classes prepares Class 4 and Class 5 students in Dharwad for the
+            entrance examinations to Sainik School (AISSEE), Navodaya Vidyalaya (JNVST), Morarji
+            Desai and Muddenahalli residential schools. Classes run at Laxmeshwar Garden, Bharati
+            Nagar, Dharwad.
           </p>
 
-          <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
-            <div>
-              <h3 className="text-lg font-bold text-[#941932]">Which exams the coaching covers</h3>
-              <p className="mt-2 text-gray-800 leading-relaxed">
-                Sainik School (AISSEE), Navodaya Vidyalaya (JNVST), Morarji Desai and
-                Muddenahalli residential school entrance examinations, for Class 4 and Class 5
-                students, boys and girls.
-              </p>
+          <dl className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
+            <div className="rounded-xl border border-gray-200 bg-white p-6">
+              <dt className="text-base font-bold text-[#941932]">Which exams</dt>
+              <dd className="mt-2 text-gray-800 leading-relaxed">
+                Sainik School (AISSEE), Navodaya Vidyalaya (JNVST), Morarji Desai and Muddenahalli
+                residential school entrance examinations.
+              </dd>
             </div>
-            <div>
-              <h3 className="text-lg font-bold text-[#941932]">Batch formats</h3>
-              <p className="mt-2 text-gray-800 leading-relaxed">
-                A 12-month regular batch and a 2-month vacation batch, both with weekly
-                examinations, monthly tests and weekly monitoring of improvement.
-              </p>
+            <div className="rounded-xl border border-gray-200 bg-white p-6">
+              <dt className="text-base font-bold text-[#941932]">Which classes</dt>
+              <dd className="mt-2 text-gray-800 leading-relaxed">
+                Class 4 and Class 5, for boys and girls.
+              </dd>
             </div>
-            <div>
-              <h3 className="text-lg font-bold text-[#941932]">Where it is</h3>
-              <p className="mt-2 text-gray-800 leading-relaxed">
-                Laxmeshwar Garden, Bharati Nagar, Dharwad, Karnataka, with a city-centre
-                campus and separate residential and non-residential facilities.
-              </p>
+            <div className="rounded-xl border border-gray-200 bg-white p-6">
+              <dt className="text-base font-bold text-[#941932]">Batch formats</dt>
+              <dd className="mt-2 text-gray-800 leading-relaxed">
+                A 12-month regular batch across the school year, and a 2-month vacation batch in
+                the holidays.
+              </dd>
             </div>
-            <div>
-              <h3 className="text-lg font-bold text-[#941932]">How to join</h3>
-              <p className="mt-2 text-gray-800 leading-relaxed">
-                Call or WhatsApp +91 9538001300, or send an enquiry from the{" "}
-                <Link href="/contact" className="font-semibold text-[#941932] underline">
-                  contact page
-                </Link>
-                . Fees and batch timings are shared on call.
-              </p>
+            <div className="rounded-xl border border-gray-200 bg-white p-6">
+              <dt className="text-base font-bold text-[#941932]">How progress is tracked</dt>
+              <dd className="mt-2 text-gray-800 leading-relaxed">
+                Weekly examinations and monthly tests, with weekly monitoring of each student&apos;s
+                improvement.
+              </dd>
             </div>
-          </div>
+          </dl>
+
+          <p className="mt-8 text-gray-800">
+            Call or WhatsApp <span className="font-semibold">+91 9538001300</span>, or see the{" "}
+            <Link href="/courses" className="font-semibold text-[#941932] underline">
+              courses and batch details
+            </Link>{" "}
+            and the{" "}
+            <Link href="/contact" className="font-semibold text-[#941932] underline">
+              contact page
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
