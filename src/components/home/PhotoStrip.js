@@ -7,7 +7,7 @@ const photos = [
   },
   {
     src: "/assets/gal5.jpg",
-    alt: "Girls and boys at their desks during a class in Dharwad",
+    alt: "Students at their desks during a class in Dharwad",
   },
   {
     src: "/assets/img35.ec86f164241358127498.png",
@@ -22,10 +22,10 @@ export default function PhotoStrip() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="text-sm font-bold uppercase tracking-wider text-[#941932]">
-              Inside the classroom
+              Photos from the classes
             </p>
             <h2 className="mt-3 text-3xl font-bold tracking-tight text-[#0D1B2A] sm:text-4xl">
-              Boys and girls, Class 4 and Class 5
+              Inside the classroom in Dharwad
             </h2>
           </div>
           <Link
