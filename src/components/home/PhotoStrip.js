@@ -2,15 +2,15 @@ import Link from "next/link";
 
 const photos = [
   {
-    src: "/assets/gal8.jpg",
+    src: "/assets/webp/gal8.webp",
     alt: "Students in a classroom at Excellent Coaching Classes, Dharwad",
   },
   {
-    src: "/assets/gal5.jpg",
+    src: "/assets/webp/gal5.webp",
     alt: "Students at their desks during a class in Dharwad",
   },
   {
-    src: "/assets/img35.ec86f164241358127498.png",
+    src: "/assets/webp/img35.webp",
     alt: "A teacher at the board during a class at Excellent Coaching Classes",
   },
 ];
@@ -45,6 +45,10 @@ export default function PhotoStrip() {
               <img
                 src={photo.src}
                 alt={photo.alt}
+                width="900"
+                height="600"
+                loading="lazy"
+                decoding="async"
                 className="h-56 w-full object-cover sm:h-64"
               />
             </div>
@@ -54,3 +58,4 @@ export default function PhotoStrip() {
     </section>
   );
 }
+
