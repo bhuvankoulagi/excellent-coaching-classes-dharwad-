@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Navbar from "@/components/common/Navbar";
 import Footer from "@/components/common/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
+import PageHero from "@/components/common/PageHero";
 import { posts, getPost } from "@/lib/posts";
 
 export function generateStaticParams() {
@@ -48,7 +49,7 @@ function formatDate(value) {
 function Block({ block }) {
   const [type, content] = block;
   if (type === "h2") {
-    return <h2 className="mt-10 text-2xl font-bold text-black sm:text-3xl">{content}</h2>;
+    return <h2 className="mt-10 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">{content}</h2>;
   }
   if (type === "ul") {
     return (
@@ -86,13 +87,8 @@ export default async function BlogPost({ params }) {
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
+      <PageHero eyebrow={formatDate(post.date)} title={post.title} intro={post.description} />
       <article className="mx-auto max-w-3xl px-6 py-12 lg:px-8">
-        <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
-          {formatDate(post.date)}
-        </p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight text-black sm:text-4xl leading-tight">
-          {post.title}
-        </h1>
 
         {post.blocks.map((block, index) => (
           <Block key={`${post.slug}-${index}`} block={block} />
@@ -100,7 +96,7 @@ export default async function BlogPost({ params }) {
 
         {post.sources && post.sources.length > 0 ? (
           <>
-            <h2 className="mt-10 text-2xl font-bold text-black sm:text-3xl">Sources</h2>
+            <h2 className="mt-10 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">Sources</h2>
             <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-gray-800">
               {post.sources.map((source) => (
                 <li key={source[1]}>
@@ -118,8 +114,8 @@ export default async function BlogPost({ params }) {
           </>
         ) : null}
 
-        <div className="mt-12 rounded-lg bg-[#F8EBD3]/60 p-6">
-          <h2 className="text-xl font-bold text-black">Visit or call</h2>
+        <div className="mt-14 rounded-3xl border border-[#f0e6d2] bg-[#fbf7f0] p-8">
+          <h2 className="text-xl font-bold text-[#941932]">Visit or call</h2>
           <p className="mt-3 text-gray-800 leading-relaxed">
             Excellent Coaching Classes, Laxmeshwar Garden, Bharati Nagar, Dharwad, Karnataka.
             Phone and WhatsApp: +91 9538001300, +91 9538677021, +91 7892608805. Email:
@@ -135,7 +131,7 @@ export default async function BlogPost({ params }) {
           </p>
         </div>
 
-        <h2 className="mt-12 text-2xl font-bold text-black sm:text-3xl">More posts</h2>
+        <h2 className="mt-14 text-2xl font-bold tracking-tight text-[#941932] sm:text-3xl">More posts</h2>
         <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-gray-800">
           {others.map((other) => (
             <li key={other.slug}>
@@ -161,3 +157,4 @@ export default async function BlogPost({ params }) {
     </main>
   );
 }
+
