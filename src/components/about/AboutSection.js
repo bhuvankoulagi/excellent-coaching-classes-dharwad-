@@ -31,9 +31,9 @@ export default function AboutSection() {
                             <span className="border-b-2 border-[#941932]">About Us</span>
                         </p>
 
-                        <h1 className="max-w-2xl mb-2 text-xl font-bold uppercase tracking-wide text-[#941932]">
+                        <p className="max-w-2xl mb-2 text-xl font-bold uppercase tracking-wide text-[#941932]">
                             About Excellent Coaching Classes, Dharwad
-                        </h1>
+                        </p>
                         <h2
                             className="max-w-2xl mb-4 text-4xl font-semibold tracking-tight leading-none md:text-4xl xl:text-4xl mt-8 text-black"
                             style={{ lineHeight: "1.2" }}
@@ -57,3 +57,4 @@ export default function AboutSection() {
         </section>
     )
 }
+
